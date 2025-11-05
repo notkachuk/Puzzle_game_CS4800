@@ -1,0 +1,46 @@
+{
+  :code {
+    :find {
+      :term "inversi"
+    }
+  }
+  :open-assets {
+    :term "game"
+  }
+  :workflow {
+    :recent-files [
+      [
+        "/README.md"
+        :html
+      ]
+      [
+        "/builtins/render/default.display_profiles"
+        :cljfx-form-view
+      ]
+      [
+        "/main/game.script"
+        :code
+      ]
+      [
+        "/main/grid.tilemap"
+        :scene
+      ]
+      [
+        "/main/main.collection"
+        :scene
+      ]
+      [
+        "/game.project"
+        :cljfx-form-view
+      ]
+      [
+        "/main/titus.tilesource"
+        :scene
+      ]
+      [
+        "/input/game.input_binding"
+        :cljfx-form-view
+      ]
+    ]
+  }
+}
